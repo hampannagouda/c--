@@ -8,7 +8,7 @@ This repository contains a collection of basic C++ and C programs. These files s
 *   **`function.cpp`**: Contains basic arithmetic functions (`add`, `sub`, `mul`, `div`) and demonstrates how to define, call, and display the results of separate functions using C++.
 *   **`ops.cpp`**: Shows various arithmetic operations and explains prefix/postfix increment and decrement operators (`+`, `-`, `*`, `%`, `/`, `++`, `--`).
 *   **`main.c`**: Another C-based example code file.
-*   **`encryption/`**: A subdirectory to store encryption-related logic and programs.
+*   **`encryption/`**: A subdirectory containing an AES-256-GCM file encryption and decryption utility (`en-de.cpp`). It uses OpenSSL to securely encrypt files with a password (using PBKDF2 key derivation) and can decrypt them back. It includes a built-in self-test mode and command-line support for encrypting/decrypting any file (e.g., images or text).
 
 ## How to Compile and Run
 
