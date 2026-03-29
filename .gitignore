@@ -1,0 +1,53 @@
+# Prerequisites
+*.d
+
+# Compiled Object files
+*.slo
+*.lo
+*.o
+*.obj
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Compiled Dynamic libraries
+*.so
+*.dylib
+*.dll
+
+# Fortran module files
+*.mod
+*.smod
+
+# Compiled Static libraries
+*.lai
+*.la
+*.a
+*.lib
+
+# Executables
+*.exe
+*.out
+*.app
+
+# Windows/Visual Studio specific files
+*.suo
+*.sln.docstates
+*.user
+*.userosscache
+*.sln.jcw
+*.suo
+*.userprefs
+*.DS_Store
+.vscode/
+.vs/
+Debug/
+Release/
+
+# Logs
+*.log
+*.bin
+*.png
+*.jpg
+*.enc
